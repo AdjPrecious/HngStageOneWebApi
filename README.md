@@ -88,8 +88,8 @@ GET /me
 **Response**
 ```json
 {
-  "name": "Joshua Onwuka",
-  "email": "contactuche02@gmail.com",
-  "github": "https://github.com/joshuauche"
+  "name": "Adjerese Precious",
+  "email": "adjereseprecious9@gmail.com",
+  "github": "https://github.com/adjprecious"
 }
 ```
